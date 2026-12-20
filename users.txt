@@ -1,0 +1,9 @@
+administrator
+master
+super
+superuser
+webmaster
+user
+msfadmin
+admin
+root
